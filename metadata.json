@@ -1,0 +1,6 @@
+{
+  "name": "duoduo宠物医疗智能助手",
+  "description": "一个界面类似Gemini的宠物疾病咨询与智能问答前端系统，支持用户登录、模拟历史记录、AI文字医疗咨询及多宠物资料卡片管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
